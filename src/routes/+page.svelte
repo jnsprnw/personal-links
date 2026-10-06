@@ -1,9 +1,9 @@
 <script lang="ts">
-	import Regular from '$lib/lists/Regular.svelte';
-	import Social from '$lib/lists/Social.svelte';
-	import Header from '$lib/ui/Header.svelte';
-	import Section from '$lib/ui/Section.svelte';
-	import type { Link } from '$types';
+	import Regular from '#lib/lists/Regular.svelte';
+	import Social from '#lib/lists/Social.svelte';
+	import Header from '#lib/ui/Header.svelte';
+	import Section from '#lib/ui/Section.svelte';
+	import type { Link } from '#types';
 
 	type Props = {
 		links: {

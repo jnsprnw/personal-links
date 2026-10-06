@@ -4,7 +4,7 @@ Inspired by [linktr.ee](https://linktr.ee/), this project aims to provide a simp
 
 ## Developing
 
-Once you've created a project and installed dependencies with `bun install`, start a development server:
+Requires Node 22.17 or newer. Set `POCKETBASE_URL` in `.env`, install dependencies with `bun install`, then start a development server:
 
 ```bash
 bun run dev

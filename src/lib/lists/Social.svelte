@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { Link } from '$types';
+	import type { Link } from '#types';
 
 	const { links }: { links: Link[] } = $props();
 </script>

@@ -1,12 +1,8 @@
+import { POCKETBASE_URL } from '$app/env/private';
 import PocketBase from 'pocketbase';
 import type { LinksRecord, TypedPocketBase } from './types';
 
-const url = Bun.env.POCKETBASE_URL;
-if (!url) {
-	throw new Error('POCKETBASE_URL not set');
-}
-
-const client = new PocketBase(url) as TypedPocketBase;
+const client = new PocketBase(POCKETBASE_URL) as TypedPocketBase;
 client.autoCancellation(false);
 
 async function getCollection(collection: string) {

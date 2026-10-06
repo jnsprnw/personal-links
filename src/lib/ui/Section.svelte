@@ -1,6 +1,6 @@
 <script lang="ts">
-	import H2 from '$lib/ui/H2.svelte';
-	import type { Link } from '$types';
+	import H2 from '#lib/ui/H2.svelte';
+	import type { Link } from '#types';
 	import type { Snippet } from 'svelte';
 
 	const { links, list, title }: { links: Link[]; list: Snippet<[Link[]]>; title: string } =

@@ -1,5 +1,5 @@
 <script lang="ts">
-	import Updated from '$lib/ui/Updated.svelte';
+	import Updated from '#lib/ui/Updated.svelte';
 	const { date }: { date: Date } = $props();
 </script>
 

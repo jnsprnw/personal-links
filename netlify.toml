@@ -1,3 +1,0 @@
-[build]
-  publish = "build"
-  command = "bun --bun run build"

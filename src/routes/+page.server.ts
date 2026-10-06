@@ -1,10 +1,6 @@
-import { dev } from '$app/environment';
-import { getLinks } from '$lib/pocketbase/pocketbase';
+import { getLinks } from '#lib/pocketbase/pocketbase.ts';
 
 export async function load() {
 	const links = await getLinks();
 	return { links };
 }
-
-export const csr = dev;
-export const prerender = true;
