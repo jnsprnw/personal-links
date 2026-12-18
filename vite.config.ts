@@ -9,7 +9,10 @@ export default defineConfig({
 			adapter: adapter(),
 			csp: {
 				directives: {
-					'default-src': ['self']
+					'default-src': ['self'],
+					// Plausible-Analytics: script and events via p.jonasparnow.com
+					'script-src': ['self', 'https://p.jonasparnow.com'],
+					'connect-src': ['self', 'https://p.jonasparnow.com']
 				}
 			},
 			// Inline all CSS so the page arrives in a single round trip

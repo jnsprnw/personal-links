@@ -5,21 +5,9 @@
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<meta name="color-scheme" content="light dark" />
 		%sveltekit.head%
-		<!-- Privacy-friendly analytics by Plausible -->
+		<!-- Privacy-friendly analytics by Plausible (stub in static/plausible-init.js, because the CSP allows no inline scripts) -->
+		<script src="/plausible-init.js"></script>
 		<script async src="https://p.jonasparnow.com/js/pa-DyJlzPLgJPFYzUuROvcXV.js"></script>
-		<script>
-			window.plausible =
-				window.plausible ||
-				function () {
-					(plausible.q = plausible.q || []).push(arguments);
-				};
-			plausible.init =
-				plausible.init ||
-				function (i) {
-					plausible.o = i || {};
-				};
-			plausible.init();
-		</script>
 	</head>
 	<body>
 		<div class="contents">%sveltekit.body%</div>
